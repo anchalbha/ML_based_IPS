@@ -1,11 +1,13 @@
-# Ignore log files
+# Ignore log and demo files
 blocked_history.log
 ips_detections.log
-
-# Optional: ignore all .log files (if more get created later)
+my_demo_commands.txt
 *.log
 
-# Ignore system or temporary files
+# Ignore virtual environments
+venv/
+
+# Ignore system/cache files
 __pycache__/
 *.pyc
 .DS_Store
