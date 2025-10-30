@@ -1,0 +1,12 @@
+# Ignore log files
+blocked_history.log
+ips_detections.log
+
+# Optional: ignore all .log files (if more get created later)
+*.log
+
+# Ignore system or temporary files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
